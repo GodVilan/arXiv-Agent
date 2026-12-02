@@ -1,9 +1,11 @@
+> **Superseded by [Scholium](https://github.com/GodVilan/langgraph-research-agent).** The benchmark numbers in this README, including MRR@5 = 0.990, are **retracted**: they came from a 100-pair QA set over an earlier corpus (arXiv 2604.*) that this repo no longer ships, so they can't be regenerated here. The audit: https://srikanthreddynandireddy.me/work/scholium
+
 <div align="center">
 
 <h1>arXiv Agent v2.1</h1>
 
 <p>
-  <strong>The 100x Semantic Research Companion — A cognitive, layout-aware ML research partner with persistent SQLite workspaces, active semantic memory consolidation, multi-agent adversarial peer review, structural RAG, and recursive citation tracing.</strong>
+  <strong>A layout-aware ML research assistant with persistent SQLite workspaces, active semantic memory consolidation, multi-agent adversarial peer review, structural RAG, and recursive citation tracing.</strong>
 </p>
 
 <p>
@@ -188,7 +190,7 @@ Generates comprehensive academic literature reviews based on planned themes.
 
 ## 📈 Benchmarks
 
-The embedding models and chunk sizes are selected based on empirical tests across 100 benchmark QA pairs:
+**Retracted** (see the note at the top): these figures came from 100 QA pairs over the earlier 2604.* corpus, which this repo no longer ships, so they can't be regenerated against the corpus here. Kept for the record only:
 
 ### Dense Retrieval Performance (Chunk Size 512)
 
